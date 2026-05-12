@@ -1,0 +1,4 @@
+component,p50_ms,p95_ms
+L1 (Parallel Input),25.0,42.0
+L2 (LLG RAG),850.0,1200.0
+L3 (Output Guard),60.0,95.0

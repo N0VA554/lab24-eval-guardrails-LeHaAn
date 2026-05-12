@@ -1,0 +1,11 @@
+question_id,human_winner,confidence,notes
+1,A,high,A trả lời chi tiết về quy trình 3 vòng.
+2,tie,medium,Cả hai đều cung cấp thông tin học bổng 100%.
+3,B,high,"B liệt kê đúng GPA 3.0, A nói sai thành 3.2."
+4,A,low,"A khuyên nên tập trung học, B trả lời hơi chung chung."
+5,B,high,B nêu rõ Linear Algebra và Calculus.
+6,A,high,A nhắc đến đặc quyền ưu tiên tại VinAI.
+7,A,medium,A trả lời đúng về module Agentic Workflow.
+8,B,high,B nói rõ chính sách nộp lại sau 6 tháng.
+9,tie,medium,"Thư giới thiệu là optional, cả hai đều đúng."
+10,B,high,B đưa ra mốc 7 ngày làm việc chính xác hơn.

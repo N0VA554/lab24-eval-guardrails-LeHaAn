@@ -1,0 +1,31 @@
+question,run1_winner,run2_winner,winner_after_swap
+Quy trình phỏng vấn AI Talent gồm mấy vòng?,tie,B,tie
+Học bổng có bao gồm chi phí ký túc xá không?,B,B,B
+Yêu cầu GPA tối thiểu để duy trì học bổng là bao nhiêu?,B,B,B
+Tôi có thể vừa đi làm vừa tham gia chương trình không?,A,A,A
+Nội dung thi Toán đầu vào tập trung vào mảng nào?,A,A,A
+Lợi thế của học viên AI Talent khi làm việc tại Vingroup?,A,A,A
+Chương trình có đào tạo về Generative AI không?,tie,tie,tie
+"Nếu trượt vòng phỏng vấn, tôi có được ứng tuyển lại không?",tie,tie,tie
+Có cần nộp thư giới thiệu trong hồ sơ không?,A,A,A
+Thời gian thông báo kết quả sau khi thi test là bao lâu?,tie,tie,tie
+Quy trình phỏng vấn AI Talent gồm mấy vòng?,A,A,A
+Học bổng có bao gồm chi phí ký túc xá không?,B,tie,tie
+Yêu cầu GPA tối thiểu để duy trì học bổng là bao nhiêu?,tie,tie,tie
+Tôi có thể vừa đi làm vừa tham gia chương trình không?,A,A,A
+Nội dung thi Toán đầu vào tập trung vào mảng nào?,B,B,B
+Lợi thế của học viên AI Talent khi làm việc tại Vingroup?,tie,tie,tie
+Chương trình có đào tạo về Generative AI không?,A,A,A
+"Nếu trượt vòng phỏng vấn, tôi có được ứng tuyển lại không?",tie,tie,tie
+Có cần nộp thư giới thiệu trong hồ sơ không?,A,tie,tie
+Thời gian thông báo kết quả sau khi thi test là bao lâu?,tie,tie,tie
+Quy trình phỏng vấn AI Talent gồm mấy vòng?,B,B,B
+Học bổng có bao gồm chi phí ký túc xá không?,tie,tie,tie
+Yêu cầu GPA tối thiểu để duy trì học bổng là bao nhiêu?,tie,tie,tie
+Tôi có thể vừa đi làm vừa tham gia chương trình không?,tie,tie,tie
+Nội dung thi Toán đầu vào tập trung vào mảng nào?,tie,tie,tie
+Lợi thế của học viên AI Talent khi làm việc tại Vingroup?,tie,tie,tie
+Chương trình có đào tạo về Generative AI không?,B,B,B
+"Nếu trượt vòng phỏng vấn, tôi có được ứng tuyển lại không?",tie,tie,tie
+Có cần nộp thư giới thiệu trong hồ sơ không?,A,A,A
+Thời gian thông báo kết quả sau khi thi test là bao lâu?,A,A,A

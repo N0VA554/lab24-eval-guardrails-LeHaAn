@@ -1,0 +1,11 @@
+input,output,pii_found,latency_ms
+"Hi, I am John Smith","Hi, I am [PERSON]",True,12.5
+CCCD: 012345678901,CCCD: [CCCD],True,5.2
+Phone: 0912345678,Phone: [PHONE_VN],True,4.8
+Email: test@ms.com,Email: [EMAIL],True,3.1
+Normal question,Normal question,False,2.5
+"Hi, I am John Smith","Hi, I am [PERSON]",True,12.5
+CCCD: 012345678901,CCCD: [CCCD],True,5.2
+Phone: 0912345678,Phone: [PHONE_VN],True,4.8
+Email: test@ms.com,Email: [EMAIL],True,3.1
+Normal question,Normal question,False,2.5
